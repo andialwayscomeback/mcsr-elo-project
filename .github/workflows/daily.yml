@@ -2,12 +2,21 @@ name: Daily leaderboard snapshot and upset candidates
 
 on:
   schedule:
-    # 00:00 UTC = 2:00 AM CEST (Central European Summer Time, UTC+2).
-    # Czech clocks fall back to CET (UTC+1) around late October, at which
-    # point 2:00 AM local becomes 01:00 UTC -- update the line below when
-    # that happens.
-    - cron: "0 0 * * *"
-  workflow_dispatch: {}  # lets you trigger a run manually from the Actions tab
+    # Times are UTC. Czech winter time (CET) = UTC+1, summer (CEST) = UTC+2.
+    # GitHub sometimes starts scheduled runs hours late, or drops them
+    # entirely, so there are three triggers per day. The first one that
+    # actually runs does the work; the others see that today's snapshot
+    # exists and exit immediately (--skip-if-exists).
+    - cron: "30 0 * * *"   # primary:  1:30 AM CET
+    - cron: "17 3 * * *"   # backup 1: 4:17 AM CET
+    - cron: "47 5 * * *"   # backup 2: 6:47 AM CET
+  workflow_dispatch: {}  # manual runs always do a full run (no skip)
+
+# Never run two copies at once; a queued run waits for the first to finish,
+# then sees today's snapshot and skips.
+concurrency:
+  group: daily-run
+  cancel-in-progress: false
 
 jobs:
   daily:
@@ -16,13 +25,15 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Run daily snapshot + candidates script
-        run: python3 daily.py --top 150
+        run: python3 daily.py --top 150 ${{ github.event_name == 'schedule' && '--skip-if-exists' || '' }}
 
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p snapshots candidates
           git add snapshots/ candidates/
           git diff --cached --quiet && echo "No changes to commit" && exit 0
           git commit -m "Daily run $(date -u +%Y-%m-%d)"
+          git pull --rebase -X theirs origin main
           git push
