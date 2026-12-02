@@ -83,11 +83,11 @@
     "match_id": 15419371,
     "date": "2026-12-01T22:34:36+00:00",
     "winner": "vrsd126",
-    "winner_rank_before": 328,
+    "winner_rank_before": 327,
     "winner_elo_gain": 27,
     "loser": "ILuvCobblestone",
     "loser_rank_before": 66,
-    "rank_gap": 262,
+    "rank_gap": 261,
     "vod_urls": [
       "https://www.twitch.tv/videos/2946505569"
     ]
@@ -805,11 +805,11 @@
     "match_id": 15422703,
     "date": "2026-12-02T01:44:25+00:00",
     "winner": "stapl3r_",
-    "winner_rank_before": 213,
+    "winner_rank_before": 214,
     "winner_elo_gain": 16,
     "loser": "Krol1337",
     "loser_rank_before": 140,
-    "rank_gap": 73,
+    "rank_gap": 74,
     "vod_urls": [
       "https://www.twitch.tv/videos/2946647717"
     ]
