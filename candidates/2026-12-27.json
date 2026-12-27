@@ -1,0 +1,1425 @@
+[
+  {
+    "match_id": 16022933,
+    "date": "2026-12-26T10:03:31+00:00",
+    "winner": "mukvl",
+    "winner_rank_before": 106,
+    "winner_elo_gain": 35,
+    "loser": "BlazeMind",
+    "loser_rank_before": 3,
+    "rank_gap": 103,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969173780"
+    ]
+  },
+  {
+    "match_id": 16026616,
+    "date": "2026-12-26T14:00:37+00:00",
+    "winner": "mukvl",
+    "winner_rank_before": 106,
+    "winner_elo_gain": 33,
+    "loser": "BeefSalad",
+    "loser_rank_before": 9,
+    "rank_gap": 97,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969197815"
+    ]
+  },
+  {
+    "match_id": 16033225,
+    "date": "2026-12-26T20:10:52+00:00",
+    "winner": "7rowl",
+    "winner_rank_before": 24,
+    "winner_elo_gain": 31,
+    "loser": "edcr",
+    "loser_rank_before": 1,
+    "rank_gap": 23,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969542832"
+    ]
+  },
+  {
+    "match_id": 16023137,
+    "date": "2026-12-26T10:19:08+00:00",
+    "winner": "ulsahinn",
+    "winner_rank_before": 40,
+    "winner_elo_gain": 31,
+    "loser": "BlazeMind",
+    "loser_rank_before": 3,
+    "rank_gap": 37,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969173780"
+    ]
+  },
+  {
+    "match_id": 16034872,
+    "date": "2026-12-26T21:42:39+00:00",
+    "winner": "BRINGBACKTUNGLE",
+    "winner_rank_before": 22,
+    "winner_elo_gain": 30,
+    "loser": "steez",
+    "loser_rank_before": 2,
+    "rank_gap": 20,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969631533",
+      "https://www.twitch.tv/videos/2969559325"
+    ]
+  },
+  {
+    "match_id": 16034225,
+    "date": "2026-12-26T21:07:58+00:00",
+    "winner": "Watermelon1708",
+    "winner_rank_before": 39,
+    "winner_elo_gain": 30,
+    "loser": "steez",
+    "loser_rank_before": 2,
+    "rank_gap": 37,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969559325"
+    ]
+  },
+  {
+    "match_id": 16023769,
+    "date": "2026-12-26T11:04:49+00:00",
+    "winner": "ulsahinn",
+    "winner_rank_before": 40,
+    "winner_elo_gain": 30,
+    "loser": "BlazeMind",
+    "loser_rank_before": 3,
+    "rank_gap": 37,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969173780"
+    ]
+  },
+  {
+    "match_id": 16019246,
+    "date": "2026-12-26T05:41:31+00:00",
+    "winner": "Pi1Mu9353",
+    "winner_rank_before": 49,
+    "winner_elo_gain": 30,
+    "loser": "nahhann",
+    "loser_rank_before": 16,
+    "rank_gap": 33,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969020082"
+    ]
+  },
+  {
+    "match_id": 16036582,
+    "date": "2026-12-26T23:19:38+00:00",
+    "winner": "huhPrince",
+    "winner_rank_before": 96,
+    "winner_elo_gain": 30,
+    "loser": "7rowl",
+    "loser_rank_before": 24,
+    "rank_gap": 72,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969542832"
+    ]
+  },
+  {
+    "match_id": 16035939,
+    "date": "2026-12-26T22:42:25+00:00",
+    "winner": "TheLandSharkJeff",
+    "winner_rank_before": 86,
+    "winner_elo_gain": 30,
+    "loser": "7rowl",
+    "loser_rank_before": 24,
+    "rank_gap": 62,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969542832"
+    ]
+  },
+  {
+    "match_id": 16027663,
+    "date": "2026-12-26T14:59:10+00:00",
+    "winner": "gothy666",
+    "winner_rank_before": 96,
+    "winner_elo_gain": 30,
+    "loser": "ulsahinn",
+    "loser_rank_before": 40,
+    "rank_gap": 56,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969243616",
+      "https://www.twitch.tv/videos/2968560657"
+    ]
+  },
+  {
+    "match_id": 16027342,
+    "date": "2026-12-26T14:41:38+00:00",
+    "winner": "mukvl",
+    "winner_rank_before": 106,
+    "winner_elo_gain": 30,
+    "loser": "ulsahinn",
+    "loser_rank_before": 40,
+    "rank_gap": 66,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969243616"
+    ]
+  },
+  {
+    "match_id": 16015374,
+    "date": "2026-12-26T01:04:50+00:00",
+    "winner": "like_stars",
+    "winner_rank_before": 47,
+    "winner_elo_gain": 29,
+    "loser": "BRINGBACKTUNGLE",
+    "loser_rank_before": 22,
+    "rank_gap": 25,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968670140",
+      "https://www.twitch.tv/videos/2968815451"
+    ]
+  },
+  {
+    "match_id": 16019789,
+    "date": "2026-12-26T06:17:03+00:00",
+    "winner": "ILuvCobblestone",
+    "winner_rank_before": 143,
+    "winner_elo_gain": 29,
+    "loser": "Aquacorde",
+    "loser_rank_before": 27,
+    "rank_gap": 116,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376"
+    ]
+  },
+  {
+    "match_id": 16026360,
+    "date": "2026-12-26T13:46:12+00:00",
+    "winner": "4antoo",
+    "winner_rank_before": 79,
+    "winner_elo_gain": 29,
+    "loser": "ulsahinn",
+    "loser_rank_before": 40,
+    "rank_gap": 39,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969243616"
+    ]
+  },
+  {
+    "match_id": 16029853,
+    "date": "2026-12-26T16:57:03+00:00",
+    "winner": "BadGamer",
+    "winner_rank_before": 12,
+    "winner_elo_gain": 28,
+    "loser": "edcr",
+    "loser_rank_before": 1,
+    "rank_gap": 11,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969366267"
+    ]
+  },
+  {
+    "match_id": 16036485,
+    "date": "2026-12-26T23:14:10+00:00",
+    "winner": "nahhann",
+    "winner_rank_before": 16,
+    "winner_elo_gain": 28,
+    "loser": "Pinne",
+    "loser_rank_before": 4,
+    "rank_gap": 12,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969653568"
+    ]
+  },
+  {
+    "match_id": 16028652,
+    "date": "2026-12-26T15:52:52+00:00",
+    "winner": "ulsahinn",
+    "winner_rank_before": 40,
+    "winner_elo_gain": 28,
+    "loser": "hackingnoises",
+    "loser_rank_before": 6,
+    "rank_gap": 34,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969243616"
+    ]
+  },
+  {
+    "match_id": 16026177,
+    "date": "2026-12-26T13:35:30+00:00",
+    "winner": "ulsahinn",
+    "winner_rank_before": 40,
+    "winner_elo_gain": 28,
+    "loser": "BeefSalad",
+    "loser_rank_before": 9,
+    "rank_gap": 31,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969243616",
+      "https://www.twitch.tv/videos/2969197815"
+    ]
+  },
+  {
+    "match_id": 16024315,
+    "date": "2026-12-26T11:42:25+00:00",
+    "winner": "Yosa1003",
+    "winner_rank_before": 27,
+    "winner_elo_gain": 28,
+    "loser": "BeefSalad",
+    "loser_rank_before": 9,
+    "rank_gap": 18,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969197815"
+    ]
+  },
+  {
+    "match_id": 16029098,
+    "date": "2026-12-26T16:16:49+00:00",
+    "winner": "DARVY__X1",
+    "winner_rank_before": 31,
+    "winner_elo_gain": 28,
+    "loser": "BadGamer",
+    "loser_rank_before": 12,
+    "rank_gap": 19,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969366267",
+      "https://www.twitch.tv/videos/2969306822"
+    ]
+  },
+  {
+    "match_id": 16032497,
+    "date": "2026-12-26T19:28:55+00:00",
+    "winner": "BRINGBACKTUNGLE",
+    "winner_rank_before": 22,
+    "winner_elo_gain": 27,
+    "loser": "BadGamer",
+    "loser_rank_before": 12,
+    "rank_gap": 10,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969366267"
+    ]
+  },
+  {
+    "match_id": 16030037,
+    "date": "2026-12-26T17:08:20+00:00",
+    "winner": "DARVY__X1",
+    "winner_rank_before": 31,
+    "winner_elo_gain": 27,
+    "loser": "BadGamer",
+    "loser_rank_before": 12,
+    "rank_gap": 19,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969366267",
+      "https://www.twitch.tv/videos/2969306822"
+    ]
+  },
+  {
+    "match_id": 16029378,
+    "date": "2026-12-26T16:30:52+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 27,
+    "loser": "DARVY__X1",
+    "loser_rank_before": 31,
+    "rank_gap": 189,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969306822"
+    ]
+  },
+  {
+    "match_id": 16030140,
+    "date": "2026-12-26T17:14:34+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 27,
+    "loser": "ulsahinn",
+    "loser_rank_before": 40,
+    "rank_gap": 180,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969243616"
+    ]
+  },
+  {
+    "match_id": 16037066,
+    "date": "2026-12-26T23:49:58+00:00",
+    "winner": "amynomaly",
+    "winner_rank_before": 101,
+    "winner_elo_gain": 27,
+    "loser": "Magmania",
+    "loser_rank_before": 56,
+    "rank_gap": 45,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969654040"
+    ]
+  },
+  {
+    "match_id": 16017342,
+    "date": "2026-12-26T03:31:03+00:00",
+    "winner": "SuperC_",
+    "winner_rank_before": 58,
+    "winner_elo_gain": 27,
+    "loser": "Magmania",
+    "loser_rank_before": 56,
+    "rank_gap": 2,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968981518"
+    ]
+  },
+  {
+    "match_id": 16030276,
+    "date": "2026-12-26T17:22:36+00:00",
+    "winner": "Skaj1",
+    "winner_rank_before": 148,
+    "winner_elo_gain": 27,
+    "loser": "boywithcards",
+    "loser_rank_before": 82,
+    "rank_gap": 66,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969347369"
+    ]
+  },
+  {
+    "match_id": 16029907,
+    "date": "2026-12-26T17:00:44+00:00",
+    "winner": "iKme_",
+    "winner_rank_before": 224,
+    "winner_elo_gain": 27,
+    "loser": "gothy666",
+    "loser_rank_before": 96,
+    "rank_gap": 128,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969372263",
+      "https://www.twitch.tv/videos/2968560657"
+    ]
+  },
+  {
+    "match_id": 16021230,
+    "date": "2026-12-26T07:58:48+00:00",
+    "winner": "Omtist",
+    "winner_rank_before": 226,
+    "winner_elo_gain": 27,
+    "loser": "ILuvCobblestone",
+    "loser_rank_before": 143,
+    "rank_gap": 83,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376"
+    ]
+  },
+  {
+    "match_id": 16032944,
+    "date": "2026-12-26T19:55:37+00:00",
+    "winner": "steez",
+    "winner_rank_before": 2,
+    "winner_elo_gain": 26,
+    "loser": "edcr",
+    "loser_rank_before": 1,
+    "rank_gap": 1,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969559325"
+    ]
+  },
+  {
+    "match_id": 16031979,
+    "date": "2026-12-26T18:59:31+00:00",
+    "winner": "7rowl",
+    "winner_rank_before": 24,
+    "winner_elo_gain": 26,
+    "loser": "hackingnoises",
+    "loser_rank_before": 6,
+    "rank_gap": 18,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969432422"
+    ]
+  },
+  {
+    "match_id": 16037530,
+    "date": "2026-12-27T00:17:58+00:00",
+    "winner": "Watermelon1708",
+    "winner_rank_before": 39,
+    "winner_elo_gain": 26,
+    "loser": "subdas",
+    "loser_rank_before": 19,
+    "rank_gap": 20,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969775174"
+    ]
+  },
+  {
+    "match_id": 16019230,
+    "date": "2026-12-26T05:40:39+00:00",
+    "winner": "Magmania",
+    "winner_rank_before": 56,
+    "winner_elo_gain": 26,
+    "loser": "subdas",
+    "loser_rank_before": 19,
+    "rank_gap": 37,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968981518"
+    ]
+  },
+  {
+    "match_id": 16027875,
+    "date": "2026-12-26T15:10:34+00:00",
+    "winner": "4antoo",
+    "winner_rank_before": 79,
+    "winner_elo_gain": 26,
+    "loser": "DARVY__X1",
+    "loser_rank_before": 31,
+    "rank_gap": 48,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969306822"
+    ]
+  },
+  {
+    "match_id": 16035389,
+    "date": "2026-12-26T22:09:50+00:00",
+    "winner": "Gabryll",
+    "winner_rank_before": 81,
+    "winner_elo_gain": 26,
+    "loser": "Watermelon1708",
+    "loser_rank_before": 39,
+    "rank_gap": 42,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969628579"
+    ]
+  },
+  {
+    "match_id": 16017737,
+    "date": "2026-12-26T03:56:34+00:00",
+    "winner": "ILuvCobblestone",
+    "winner_rank_before": 143,
+    "winner_elo_gain": 26,
+    "loser": "SuperC_",
+    "loser_rank_before": 58,
+    "rank_gap": 85,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376"
+    ]
+  },
+  {
+    "match_id": 16034882,
+    "date": "2026-12-26T21:43:34+00:00",
+    "winner": "huhPrince",
+    "winner_rank_before": 96,
+    "winner_elo_gain": 26,
+    "loser": "Gabryll",
+    "loser_rank_before": 81,
+    "rank_gap": 15,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969628579"
+    ]
+  },
+  {
+    "match_id": 16034747,
+    "date": "2026-12-26T21:35:52+00:00",
+    "winner": "Bartorino",
+    "winner_rank_before": 148,
+    "winner_elo_gain": 26,
+    "loser": "Gabryll",
+    "loser_rank_before": 81,
+    "rank_gap": 67,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969628579"
+    ]
+  },
+  {
+    "match_id": 16015688,
+    "date": "2026-12-26T01:29:04+00:00",
+    "winner": "CookieAddicts",
+    "winner_rank_before": 291,
+    "winner_elo_gain": 26,
+    "loser": "ninapigs",
+    "loser_rank_before": 85,
+    "rank_gap": 206,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968723121"
+    ]
+  },
+  {
+    "match_id": 16028722,
+    "date": "2026-12-26T15:56:10+00:00",
+    "winner": "SamonMCSR",
+    "winner_rank_before": 280,
+    "winner_elo_gain": 26,
+    "loser": "Unknwonc",
+    "loser_rank_before": 145,
+    "rank_gap": 135,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969323296"
+    ]
+  },
+  {
+    "match_id": 16027135,
+    "date": "2026-12-26T14:30:24+00:00",
+    "winner": "ulsahinn",
+    "winner_rank_before": 40,
+    "winner_elo_gain": 25,
+    "loser": "BeefSalad",
+    "loser_rank_before": 9,
+    "rank_gap": 31,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969197815",
+      "https://www.twitch.tv/videos/2969243616"
+    ]
+  },
+  {
+    "match_id": 16015033,
+    "date": "2026-12-26T00:39:03+00:00",
+    "winner": "MrBudgiee",
+    "winner_rank_before": 36,
+    "winner_elo_gain": 25,
+    "loser": "BadGamer",
+    "loser_rank_before": 12,
+    "rank_gap": 24,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968461138"
+    ]
+  },
+  {
+    "match_id": 16031507,
+    "date": "2026-12-26T18:32:33+00:00",
+    "winner": "ulsahinn",
+    "winner_rank_before": 40,
+    "winner_elo_gain": 25,
+    "loser": "7rowl",
+    "loser_rank_before": 24,
+    "rank_gap": 16,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969432422"
+    ]
+  },
+  {
+    "match_id": 16028606,
+    "date": "2026-12-26T15:49:39+00:00",
+    "winner": "Airpodsz",
+    "winner_rank_before": 60,
+    "winner_elo_gain": 25,
+    "loser": "DARVY__X1",
+    "loser_rank_before": 31,
+    "rank_gap": 29,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969306822"
+    ]
+  },
+  {
+    "match_id": 16035480,
+    "date": "2026-12-26T22:15:15+00:00",
+    "winner": "ninapigs",
+    "winner_rank_before": 85,
+    "winner_elo_gain": 25,
+    "loser": "Watermelon1708",
+    "loser_rank_before": 39,
+    "rank_gap": 46,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969456622"
+    ]
+  },
+  {
+    "match_id": 16027884,
+    "date": "2026-12-26T15:11:28+00:00",
+    "winner": "WumbusZero",
+    "winner_rank_before": 76,
+    "winner_elo_gain": 25,
+    "loser": "ulsahinn",
+    "loser_rank_before": 40,
+    "rank_gap": 36,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969243616"
+    ]
+  },
+  {
+    "match_id": 16021584,
+    "date": "2026-12-26T08:24:26+00:00",
+    "winner": "cbirrd",
+    "winner_rank_before": 68,
+    "winner_elo_gain": 25,
+    "loser": "Pi1Mu9353",
+    "loser_rank_before": 49,
+    "rank_gap": 19,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969020082",
+      "https://www.twitch.tv/videos/2969111510"
+    ]
+  },
+  {
+    "match_id": 16021097,
+    "date": "2026-12-26T07:48:47+00:00",
+    "winner": "SuperC_",
+    "winner_rank_before": 58,
+    "winner_elo_gain": 25,
+    "loser": "Pi1Mu9353",
+    "loser_rank_before": 49,
+    "rank_gap": 9,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969020082"
+    ]
+  },
+  {
+    "match_id": 16030155,
+    "date": "2026-12-26T17:15:30+00:00",
+    "winner": "gothy666",
+    "winner_rank_before": 96,
+    "winner_elo_gain": 25,
+    "loser": "Gabryll",
+    "loser_rank_before": 81,
+    "rank_gap": 15,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968560657"
+    ]
+  },
+  {
+    "match_id": 16031567,
+    "date": "2026-12-26T18:35:57+00:00",
+    "winner": "mika4mfu",
+    "winner_rank_before": 252,
+    "winner_elo_gain": 25,
+    "loser": "gothy666",
+    "loser_rank_before": 96,
+    "rank_gap": 156,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968560657"
+    ]
+  },
+  {
+    "match_id": 16027645,
+    "date": "2026-12-26T14:58:05+00:00",
+    "winner": "FlaxyB",
+    "winner_rank_before": 138,
+    "winner_elo_gain": 25,
+    "loser": "SLEEPINGBOY80",
+    "loser_rank_before": 115,
+    "rank_gap": 23,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969310616"
+    ]
+  },
+  {
+    "match_id": 16024270,
+    "date": "2026-12-26T11:39:18+00:00",
+    "winner": "BuruAkaibu",
+    "winner_rank_before": 303,
+    "winner_elo_gain": 25,
+    "loser": "Bartorino",
+    "loser_rank_before": 148,
+    "rank_gap": 155,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969149025"
+    ]
+  },
+  {
+    "match_id": 16024498,
+    "date": "2026-12-26T11:53:49+00:00",
+    "winner": "BeefSalad",
+    "winner_rank_before": 9,
+    "winner_elo_gain": 24,
+    "loser": "BlazeMind",
+    "loser_rank_before": 3,
+    "rank_gap": 6,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969197815",
+      "https://www.twitch.tv/videos/2969173780"
+    ]
+  },
+  {
+    "match_id": 16024026,
+    "date": "2026-12-26T11:23:20+00:00",
+    "winner": "BeefSalad",
+    "winner_rank_before": 9,
+    "winner_elo_gain": 24,
+    "loser": "BlazeMind",
+    "loser_rank_before": 3,
+    "rank_gap": 6,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969173780",
+      "https://www.twitch.tv/videos/2969197815"
+    ]
+  },
+  {
+    "match_id": 16029660,
+    "date": "2026-12-26T16:47:13+00:00",
+    "winner": "BadGamer",
+    "winner_rank_before": 12,
+    "winner_elo_gain": 24,
+    "loser": "hackingnoises",
+    "loser_rank_before": 6,
+    "rank_gap": 6,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969366267"
+    ]
+  },
+  {
+    "match_id": 16035757,
+    "date": "2026-12-26T22:31:45+00:00",
+    "winner": "nahhann",
+    "winner_rank_before": 16,
+    "winner_elo_gain": 24,
+    "loser": "BadGamer",
+    "loser_rank_before": 12,
+    "rank_gap": 4,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969366267"
+    ]
+  },
+  {
+    "match_id": 16020562,
+    "date": "2026-12-26T07:10:11+00:00",
+    "winner": "ILuvCobblestone",
+    "winner_rank_before": 143,
+    "winner_elo_gain": 24,
+    "loser": "cbirrd",
+    "loser_rank_before": 68,
+    "rank_gap": 75,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376",
+      "https://www.twitch.tv/videos/2969111510"
+    ]
+  },
+  {
+    "match_id": 16026794,
+    "date": "2026-12-26T14:11:27+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 24,
+    "loser": "4antoo",
+    "loser_rank_before": 79,
+    "rank_gap": 141,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969179898"
+    ]
+  },
+  {
+    "match_id": 16034610,
+    "date": "2026-12-26T21:28:28+00:00",
+    "winner": "ninapigs",
+    "winner_rank_before": 85,
+    "winner_elo_gain": 24,
+    "loser": "Gabryll",
+    "loser_rank_before": 81,
+    "rank_gap": 4,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969456622",
+      "https://www.twitch.tv/videos/2969628579"
+    ]
+  },
+  {
+    "match_id": 16023030,
+    "date": "2026-12-26T10:10:26+00:00",
+    "winner": "senez",
+    "winner_rank_before": 193,
+    "winner_elo_gain": 24,
+    "loser": "boywithcards",
+    "loser_rank_before": 82,
+    "rank_gap": 111,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969127267"
+    ]
+  },
+  {
+    "match_id": 16021140,
+    "date": "2026-12-26T07:51:33+00:00",
+    "winner": "ElegantRobin",
+    "winner_rank_before": 155,
+    "winner_elo_gain": 24,
+    "loser": "boywithcards",
+    "loser_rank_before": 82,
+    "rank_gap": 73,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969127267"
+    ]
+  },
+  {
+    "match_id": 16017122,
+    "date": "2026-12-26T03:16:32+00:00",
+    "winner": "ILuvCobblestone",
+    "winner_rank_before": 143,
+    "winner_elo_gain": 24,
+    "loser": "Bloonskiller",
+    "loser_rank_before": 84,
+    "rank_gap": 59,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376"
+    ]
+  },
+  {
+    "match_id": 16033099,
+    "date": "2026-12-26T20:04:03+00:00",
+    "winner": "Unknwonc",
+    "winner_rank_before": 145,
+    "winner_elo_gain": 24,
+    "loser": "ninapigs",
+    "loser_rank_before": 85,
+    "rank_gap": 60,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969456622"
+    ]
+  },
+  {
+    "match_id": 16025143,
+    "date": "2026-12-26T12:34:39+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 24,
+    "loser": "pigswitch",
+    "loser_rank_before": 94,
+    "rank_gap": 126,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969179898"
+    ]
+  },
+  {
+    "match_id": 16020886,
+    "date": "2026-12-26T07:33:28+00:00",
+    "winner": "BunchaStuff10",
+    "winner_rank_before": 246,
+    "winner_elo_gain": 24,
+    "loser": "ILuvCobblestone",
+    "loser_rank_before": 143,
+    "rank_gap": 103,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376"
+    ]
+  },
+  {
+    "match_id": 16025082,
+    "date": "2026-12-26T12:30:49+00:00",
+    "winner": "BeefSalad",
+    "winner_rank_before": 9,
+    "winner_elo_gain": 23,
+    "loser": "BlazeMind",
+    "loser_rank_before": 3,
+    "rank_gap": 6,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969173780",
+      "https://www.twitch.tv/videos/2969197815"
+    ]
+  },
+  {
+    "match_id": 16033892,
+    "date": "2026-12-26T20:49:08+00:00",
+    "winner": "BadGamer",
+    "winner_rank_before": 12,
+    "winner_elo_gain": 23,
+    "loser": "Pinne",
+    "loser_rank_before": 4,
+    "rank_gap": 8,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969366267"
+    ]
+  },
+  {
+    "match_id": 16019636,
+    "date": "2026-12-26T06:06:53+00:00",
+    "winner": "Magmania",
+    "winner_rank_before": 56,
+    "winner_elo_gain": 23,
+    "loser": "Aquacorde",
+    "loser_rank_before": 27,
+    "rank_gap": 29,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968981518"
+    ]
+  },
+  {
+    "match_id": 16022388,
+    "date": "2026-12-26T09:21:54+00:00",
+    "winner": "Pi1Mu9353",
+    "winner_rank_before": 49,
+    "winner_elo_gain": 23,
+    "loser": "ulsahinn",
+    "loser_rank_before": 40,
+    "rank_gap": 9,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969020082"
+    ]
+  },
+  {
+    "match_id": 16029289,
+    "date": "2026-12-26T16:26:15+00:00",
+    "winner": "gothy666",
+    "winner_rank_before": 96,
+    "winner_elo_gain": 23,
+    "loser": "WumbusZero",
+    "loser_rank_before": 76,
+    "rank_gap": 20,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968560657"
+    ]
+  },
+  {
+    "match_id": 16032538,
+    "date": "2026-12-26T19:31:07+00:00",
+    "winner": "gothy666",
+    "winner_rank_before": 96,
+    "winner_elo_gain": 23,
+    "loser": "ninapigs",
+    "loser_rank_before": 85,
+    "rank_gap": 11,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969287738",
+      "https://www.twitch.tv/videos/2969456622"
+    ]
+  },
+  {
+    "match_id": 16035490,
+    "date": "2026-12-26T22:15:43+00:00",
+    "winner": "amynomaly",
+    "winner_rank_before": 101,
+    "winner_elo_gain": 23,
+    "loser": "TheLandSharkJeff",
+    "loser_rank_before": 86,
+    "rank_gap": 15,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969654040"
+    ]
+  },
+  {
+    "match_id": 16026032,
+    "date": "2026-12-26T13:26:45+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 23,
+    "loser": "pigswitch",
+    "loser_rank_before": 94,
+    "rank_gap": 126,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969179898"
+    ]
+  },
+  {
+    "match_id": 16024392,
+    "date": "2026-12-26T11:47:12+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 23,
+    "loser": "pigswitch",
+    "loser_rank_before": 94,
+    "rank_gap": 126,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969179898"
+    ]
+  },
+  {
+    "match_id": 16034333,
+    "date": "2026-12-26T21:14:13+00:00",
+    "winner": "catpats",
+    "winner_rank_before": 273,
+    "winner_elo_gain": 23,
+    "loser": "huhPrince",
+    "loser_rank_before": 96,
+    "rank_gap": 177,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969596431"
+    ]
+  },
+  {
+    "match_id": 16036748,
+    "date": "2026-12-26T23:30:52+00:00",
+    "winner": "stapl3r_",
+    "winner_rank_before": 123,
+    "winner_elo_gain": 23,
+    "loser": "amynomaly",
+    "loser_rank_before": 101,
+    "rank_gap": 22,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969654040"
+    ]
+  },
+  {
+    "match_id": 16024964,
+    "date": "2026-12-26T12:22:29+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 23,
+    "loser": "cornflakesmcsr",
+    "loser_rank_before": 106,
+    "rank_gap": 114,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969179898"
+    ]
+  },
+  {
+    "match_id": 16023984,
+    "date": "2026-12-26T11:19:30+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 23,
+    "loser": "cornflakesmcsr",
+    "loser_rank_before": 106,
+    "rank_gap": 114,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969179898"
+    ]
+  },
+  {
+    "match_id": 16020186,
+    "date": "2026-12-26T06:45:03+00:00",
+    "winner": "vrsd126",
+    "winner_rank_before": 209,
+    "winner_elo_gain": 23,
+    "loser": "ILuvCobblestone",
+    "loser_rank_before": 143,
+    "rank_gap": 66,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376"
+    ]
+  },
+  {
+    "match_id": 16034616,
+    "date": "2026-12-26T21:28:43+00:00",
+    "winner": "catpats",
+    "winner_rank_before": 273,
+    "winner_elo_gain": 23,
+    "loser": "Bartorino",
+    "loser_rank_before": 148,
+    "rank_gap": 125,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969596431"
+    ]
+  },
+  {
+    "match_id": 16018483,
+    "date": "2026-12-26T04:47:16+00:00",
+    "winner": "Magmania",
+    "winner_rank_before": 56,
+    "winner_elo_gain": 22,
+    "loser": "subdas",
+    "loser_rank_before": 19,
+    "rank_gap": 37,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968981518"
+    ]
+  },
+  {
+    "match_id": 16035445,
+    "date": "2026-12-26T22:13:04+00:00",
+    "winner": "Aquacorde",
+    "winner_rank_before": 27,
+    "winner_elo_gain": 22,
+    "loser": "BRINGBACKTUNGLE",
+    "loser_rank_before": 22,
+    "rank_gap": 5,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969631533",
+      "https://www.twitch.tv/videos/2969494876"
+    ]
+  },
+  {
+    "match_id": 16034677,
+    "date": "2026-12-26T21:31:55+00:00",
+    "winner": "Watermelon1708",
+    "winner_rank_before": 39,
+    "winner_elo_gain": 22,
+    "loser": "BRINGBACKTUNGLE",
+    "loser_rank_before": 22,
+    "rank_gap": 17,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969631533"
+    ]
+  },
+  {
+    "match_id": 16034687,
+    "date": "2026-12-26T21:32:34+00:00",
+    "winner": "Magmania",
+    "winner_rank_before": 56,
+    "winner_elo_gain": 22,
+    "loser": "Aquacorde",
+    "loser_rank_before": 27,
+    "rank_gap": 29,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969494876"
+    ]
+  },
+  {
+    "match_id": 16022229,
+    "date": "2026-12-26T09:10:22+00:00",
+    "winner": "mukvl",
+    "winner_rank_before": 106,
+    "winner_elo_gain": 22,
+    "loser": "Pi1Mu9353",
+    "loser_rank_before": 49,
+    "rank_gap": 57,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969020082"
+    ]
+  },
+  {
+    "match_id": 16020982,
+    "date": "2026-12-26T07:40:53+00:00",
+    "winner": "Geegeeboy_49",
+    "winner_rank_before": 110,
+    "winner_elo_gain": 22,
+    "loser": "cbirrd",
+    "loser_rank_before": 68,
+    "rank_gap": 42,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969111510"
+    ]
+  },
+  {
+    "match_id": 16029072,
+    "date": "2026-12-26T16:15:20+00:00",
+    "winner": "boywithcards",
+    "winner_rank_before": 82,
+    "winner_elo_gain": 22,
+    "loser": "WumbusZero",
+    "loser_rank_before": 76,
+    "rank_gap": 6,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969347369"
+    ]
+  },
+  {
+    "match_id": 16037307,
+    "date": "2026-12-27T00:04:53+00:00",
+    "winner": "amynomaly",
+    "winner_rank_before": 101,
+    "winner_elo_gain": 22,
+    "loser": "TheLandSharkJeff",
+    "loser_rank_before": 86,
+    "rank_gap": 15,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969654040"
+    ]
+  },
+  {
+    "match_id": 16027192,
+    "date": "2026-12-26T14:33:27+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 22,
+    "loser": "gothy666",
+    "loser_rank_before": 96,
+    "rank_gap": 124,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968560657",
+      "https://www.twitch.tv/videos/2969179898"
+    ]
+  },
+  {
+    "match_id": 16028883,
+    "date": "2026-12-26T16:04:06+00:00",
+    "winner": "galaxy1010_w",
+    "winner_rank_before": 217,
+    "winner_elo_gain": 22,
+    "loser": "SLEEPINGBOY80",
+    "loser_rank_before": 115,
+    "rank_gap": 102,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969310616"
+    ]
+  },
+  {
+    "match_id": 16018567,
+    "date": "2026-12-26T04:53:37+00:00",
+    "winner": "Fkhxyy",
+    "winner_rank_before": 303,
+    "winner_elo_gain": 22,
+    "loser": "ILuvCobblestone",
+    "loser_rank_before": 143,
+    "rank_gap": 160,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376"
+    ]
+  },
+  {
+    "match_id": 16036345,
+    "date": "2026-12-26T23:05:29+00:00",
+    "winner": "7rowl",
+    "winner_rank_before": 24,
+    "winner_elo_gain": 21,
+    "loser": "nahhann",
+    "loser_rank_before": 16,
+    "rank_gap": 8,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969542832"
+    ]
+  },
+  {
+    "match_id": 16015036,
+    "date": "2026-12-26T00:39:31+00:00",
+    "winner": "BRINGBACKTUNGLE",
+    "winner_rank_before": 22,
+    "winner_elo_gain": 21,
+    "loser": "Frolde",
+    "loser_rank_before": 18,
+    "rank_gap": 4,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968815451"
+    ]
+  },
+  {
+    "match_id": 16015705,
+    "date": "2026-12-26T01:30:27+00:00",
+    "winner": "TheLandSharkJeff",
+    "winner_rank_before": 86,
+    "winner_elo_gain": 21,
+    "loser": "like_stars",
+    "loser_rank_before": 47,
+    "rank_gap": 39,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968670140"
+    ]
+  },
+  {
+    "match_id": 16018383,
+    "date": "2026-12-26T04:40:33+00:00",
+    "winner": "Toolscreen",
+    "winner_rank_before": 309,
+    "winner_elo_gain": 21,
+    "loser": "mrc_y",
+    "loser_rank_before": 131,
+    "rank_gap": 178,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968937006"
+    ]
+  },
+  {
+    "match_id": 16017566,
+    "date": "2026-12-26T03:45:30+00:00",
+    "winner": "R3nR",
+    "winner_rank_before": 240,
+    "winner_elo_gain": 21,
+    "loser": "ILuvCobblestone",
+    "loser_rank_before": 143,
+    "rank_gap": 97,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968936376"
+    ]
+  },
+  {
+    "match_id": 16028075,
+    "date": "2026-12-26T15:22:09+00:00",
+    "winner": "ulsahinn",
+    "winner_rank_before": 40,
+    "winner_elo_gain": 20,
+    "loser": "DARVY__X1",
+    "loser_rank_before": 31,
+    "rank_gap": 9,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969243616",
+      "https://www.twitch.tv/videos/2969306822"
+    ]
+  },
+  {
+    "match_id": 16031744,
+    "date": "2026-12-26T18:46:08+00:00",
+    "winner": "zyl0h_",
+    "winner_rank_before": 125,
+    "winner_elo_gain": 20,
+    "loser": "huhPrince",
+    "loser_rank_before": 96,
+    "rank_gap": 29,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969454047"
+    ]
+  },
+  {
+    "match_id": 16031364,
+    "date": "2026-12-26T18:23:40+00:00",
+    "winner": "cornflakesmcsr",
+    "winner_rank_before": 106,
+    "winner_elo_gain": 20,
+    "loser": "gothy666",
+    "loser_rank_before": 96,
+    "rank_gap": 10,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968560657"
+    ]
+  },
+  {
+    "match_id": 16026592,
+    "date": "2026-12-26T13:59:05+00:00",
+    "winner": "soffjustbad",
+    "winner_rank_before": 220,
+    "winner_elo_gain": 20,
+    "loser": "Fr4nkey",
+    "loser_rank_before": 136,
+    "rank_gap": 84,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969179898"
+    ]
+  },
+  {
+    "match_id": 16016255,
+    "date": "2026-12-26T02:12:26+00:00",
+    "winner": "BRINGBACKTUNGLE",
+    "winner_rank_before": 22,
+    "winner_elo_gain": 19,
+    "loser": "subdas",
+    "loser_rank_before": 19,
+    "rank_gap": 3,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968797275"
+    ]
+  },
+  {
+    "match_id": 16030608,
+    "date": "2026-12-26T17:41:04+00:00",
+    "winner": "7rowl",
+    "winner_rank_before": 24,
+    "winner_elo_gain": 19,
+    "loser": "BRINGBACKTUNGLE",
+    "loser_rank_before": 22,
+    "rank_gap": 2,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969432422"
+    ]
+  },
+  {
+    "match_id": 16017063,
+    "date": "2026-12-26T03:12:52+00:00",
+    "winner": "Magmania",
+    "winner_rank_before": 56,
+    "winner_elo_gain": 19,
+    "loser": "lowk3y_",
+    "loser_rank_before": 23,
+    "rank_gap": 33,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968981518"
+    ]
+  },
+  {
+    "match_id": 16015083,
+    "date": "2026-12-26T00:42:52+00:00",
+    "winner": "gilbert14",
+    "winner_rank_before": 94,
+    "winner_elo_gain": 19,
+    "loser": "ninapigs",
+    "loser_rank_before": 85,
+    "rank_gap": 9,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2968723121"
+    ]
+  },
+  {
+    "match_id": 16027431,
+    "date": "2026-12-26T14:46:22+00:00",
+    "winner": "SLEEPINGBOY80",
+    "winner_rank_before": 115,
+    "winner_elo_gain": 19,
+    "loser": "gothy666",
+    "loser_rank_before": 96,
+    "rank_gap": 19,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969310616",
+      "https://www.twitch.tv/videos/2968560657"
+    ]
+  },
+  {
+    "match_id": 16032704,
+    "date": "2026-12-26T19:40:52+00:00",
+    "winner": "7rowl",
+    "winner_rank_before": 24,
+    "winner_elo_gain": 17,
+    "loser": "BRINGBACKTUNGLE",
+    "loser_rank_before": 22,
+    "rank_gap": 2,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969542832"
+    ]
+  },
+  {
+    "match_id": 16025512,
+    "date": "2026-12-26T12:56:52+00:00",
+    "winner": "BeefSalad",
+    "winner_rank_before": 9,
+    "winner_elo_gain": 16,
+    "loser": "hackingnoises",
+    "loser_rank_before": 6,
+    "rank_gap": 3,
+    "vod_urls": [
+      "https://www.twitch.tv/videos/2969197815"
+    ]
+  }
+]
